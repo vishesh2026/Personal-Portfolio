@@ -1,5 +1,5 @@
 
-# 🌐 Vishesh Kumawat — Personal Portfolio
+# 🌐 Vishesh Kumawat — Portfolio Website
 
 Welcome to my **developer portfolio** built with **Next.js 15**, **Tailwind CSS**, and modern web tools. This site showcases my journey, skills, and projects — all wrapped in a sleek, animated, and responsive UI.
 
@@ -10,7 +10,7 @@ Welcome to my **developer portfolio** built with **Next.js 15**, **Tailwind CSS*
 ---
 ## 🚀 Live Demo
 
-🔗 [Visit Portfolio Website]()
+🔗 [Visit Portfolio Website](https://vishesh-portfolio-beige.vercel.app/)
 
 ---
 
@@ -92,7 +92,7 @@ NEXT_PUBLIC_EMAILJS_PUBLIC_KEY=
 
 ## 📦 Deployment
 
-deployed  [here]()
+deployed  [here](https://vishesh-portfolio-beige.vercel.app/)
 
 ---
 
@@ -101,9 +101,3 @@ deployed  [here]()
 This project is open-source and available under the [MIT License](LICENSE).
 
 ---
-
-## 📬 Contact Me
-
-Got a project in mind or just want to say hi?
-
-```
